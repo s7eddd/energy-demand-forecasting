@@ -1,0 +1,11 @@
+split,model,MAPE_%,MAE_MW,RMSE_MW,bias_MW
+valid 2017,Seasonal naive (same hour last week),9.241,2639.031,3757.557,-2.218
+valid 2017,Ridge regression,7.17,2056.968,2745.196,-372.001
+valid 2017,LightGBM (own features only),6.073,1749.506,2486.363,-284.23
+valid 2017,Hybrid LightGBM (+ official forecast),1.25,365.15,494.111,-55.39
+valid 2017,Official TSO forecast,1.076,314.103,430.097,2.299
+test 2018,Seasonal naive (same hour last week),9.12,2643.109,3811.149,10.907
+test 2018,Ridge regression,6.871,1994.65,2685.274,-284.972
+test 2018,LightGBM (own features only),5.398,1580.935,2332.869,-286.217
+test 2018,Hybrid LightGBM (+ official forecast),1.026,302.116,429.225,-35.636
+test 2018,Official TSO forecast,0.926,269.881,389.344,3.415

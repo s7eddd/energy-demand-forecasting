@@ -1,0 +1,31 @@
+split,hours_ahead,method,MAPE_%,MAE_MW,RMSE_MW,bias_MW,error_change_vs_official_%
+valid 2017,1,Official forecast,1.076,314.103,430.097,2.299,0.0
+valid 2017,1,Official + latest error,0.474,135.609,192.216,0.053,-56.0
+valid 2017,1,Official + ML correction,0.449,129.003,177.658,-4.7,-58.2
+test 2018,1,Official forecast,0.926,269.881,389.344,3.415,0.0
+test 2018,1,Official + latest error,0.454,131.118,258.134,-0.05,-50.9
+test 2018,1,Official + ML correction,0.419,120.889,209.764,-1.456,-54.7
+valid 2017,2,Official forecast,1.076,314.103,430.097,2.299,0.0
+valid 2017,2,Official + latest error,0.722,206.54,284.464,0.053,-32.9
+valid 2017,2,Official + ML correction,0.645,185.588,251.533,-8.073,-40.1
+test 2018,2,Official forecast,0.926,269.881,389.344,3.415,0.0
+test 2018,2,Official + latest error,0.668,192.826,319.167,-0.098,-27.9
+test 2018,2,Official + ML correction,0.584,169.104,261.863,-2.64,-36.9
+valid 2017,3,Official forecast,1.076,314.103,430.097,2.299,0.0
+valid 2017,3,Official + latest error,0.901,256.891,349.049,0.064,-16.2
+valid 2017,3,Official + ML correction,0.765,220.417,297.416,-9.212,-28.9
+test 2018,3,Official forecast,0.926,269.881,389.344,3.415,0.0
+test 2018,3,Official + latest error,0.814,234.46,366.597,-0.139,-12.1
+test 2018,3,Official + ML correction,0.691,200.254,297.302,-4.513,-25.4
+valid 2017,6,Official forecast,1.076,314.103,430.097,2.299,0.0
+valid 2017,6,Official + latest error,1.238,348.754,463.526,0.172,15.1
+valid 2017,6,Official + ML correction,0.953,276.319,372.939,-12.595,-11.4
+test 2018,6,Official forecast,0.926,269.881,389.344,3.415,0.0
+test 2018,6,Official + latest error,1.087,308.93,452.689,-0.166,17.4
+test 2018,6,Official + ML correction,0.839,244.355,353.506,-7.213,-9.4
+valid 2017,12,Official forecast,1.076,314.103,430.097,2.299,0.0
+valid 2017,12,Official + latest error,1.494,419.654,557.085,0.444,38.9
+valid 2017,12,Official + ML correction,1.051,306.748,417.601,-12.412,-2.2
+test 2018,12,Official forecast,0.926,269.881,389.344,3.415,0.0
+test 2018,12,Official + latest error,1.294,365.326,519.767,-0.242,39.7
+test 2018,12,Official + ML correction,0.917,267.76,386.456,-14.419,-1.0

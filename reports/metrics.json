@@ -1,0 +1,42 @@
+{
+  "test_hours": 8760,
+  "missing_hours_filled": 36,
+  "test_mape": {
+    "Seasonal naive (same hour last week)": 9.12,
+    "Ridge regression": 6.871,
+    "LightGBM (own features only)": 5.398,
+    "Hybrid LightGBM (+ official forecast)": 1.026,
+    "Official TSO forecast": 0.926
+  },
+  "hybrid_vs_tso_error_reduction_%": -10.8,
+  "peak_hours_mape": {
+    "tso": 0.982,
+    "own": 8.009,
+    "hybrid": 1.274
+  },
+  "months_hybrid_beats_tso": 0,
+  "top_features": {
+    "hour": 0.402,
+    "mean_same_hour_4w": 0.1397,
+    "load_at_issue": 0.0933,
+    "mean_24h_to_issue": 0.0505,
+    "dow": 0.045,
+    "doy_cos": 0.0371
+  },
+  "intraday_1h_interval_80_coverage": 0.8,
+  "intraday_1h_interval_80_avg_width_MW": 377.0,
+  "intraday_test_mape_by_horizon": {
+    "1": 0.419,
+    "2": 0.584,
+    "3": 0.691,
+    "6": 0.839,
+    "12": 0.917
+  },
+  "intraday_error_change_vs_official_%": {
+    "1": -54.7,
+    "2": -36.9,
+    "3": -25.4,
+    "6": -9.4,
+    "12": -1.0
+  }
+}
